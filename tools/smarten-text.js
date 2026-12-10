@@ -55,7 +55,6 @@ function replaceTypography(text, debugMode = false) {
 
   text = text
     .replace(/--/g, '—')           // em dash
-    .replace(/(\S)\.{3}(\S)/g, '$1…$2') // tight ellipsis
     .replace(/\.{3}/g, '…');       // standard ellipsis
 
   text = smartenQuotes(text);
