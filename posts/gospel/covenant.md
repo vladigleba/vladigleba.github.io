@@ -135,5 +135,107 @@ The promises to Abraham are available to all because Christ, who is the Savior o
 > Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands; that at that time ye were without Christ, being aliens from the commonwealth of Israel, and *strangers from the covenants of promise*, having no hope, and without God in the world. But now *in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ*.
 {% ct 'Ephesians 2:11-13' %}
 
-TO DO:
-- all the subduing adam and eve would’ve done will be fulfilled in the New Jerusalem
+When Abraham sacrificed the ram in place of his son, he had a better understanding of what it would take for him and his spiritual descendants to be saved. Sin is so horrendous that it would require the life of an innocent victim, and not just any victim, but the Creator of the worlds. Like Isaac, He would not resist but pray: “O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt” {% rf 'Matthew 26:39' %}. Unlike Isaac, He would not be spared. And because He was not spared, Isaac was able to walk away from that altar alive, as Adam and Eve walked away after they fell—as we all have after we sinned. Every heartbeat, every breath is a gift, purchased by the blood of the Lamb, so we could have another chance to be saved.
+ 
+> He whose goings forth have been from the days of eternity, the first-born of God, was born again in order that we might be born again. If Jesus Christ had never been born again, could you and I have ever been born again? No. But He was born again, from the world of righteousness into the world of sin; that we might be born again, from the world of sin into the world of righteousness. *He was born again and was made partaker of the human nature that we might be born again and so made partakers of the divine nature. He was born again, unto earth, unto sin, and unto man, that we might be born again unto heaven, unto righteousness and unto God.*
+{% ct 'Jones, Alonzo. The Advent Review and Sabbath Herald, vol. 76, August 1, 1898, p. 487' %}
+
+In Christ, God has given to us “all things that pertain unto life and godliness,” that, together with Abraham, we might be partakers of His promises {% rf '2 Peter 1:3' %}. Abraham did not receive any blessings that are not available to us, for all his blessings were bound up in Christ, as they are for us. The covenant with Abraham is everlasting because it is the everlasting gospel that has been preached since Eden, where God promised that He would put enmity between us and Satan. Because we naturally find sin attractive, any hatred for sin and a hunger for holiness is evidence of the supernatural work of God’s grace in our lives, the fulfillment of that {% rf 'Genesis 3:15' false %} promise. 
+
+According to {% rf 'Revelation 14:6' false %}, the gospel proclamation will reach its climax in the last generation, when it will reach every people group on earth.[^3] And it will not only be proclaimed, but lived, for the preceding verse describes a body of believers in whose “mouth was found no guile: for they are without fault before the throne of God {% rf 'Revelation 14:5' %}. Christ will have followers scattered throughout the earth in whom His character, which is His glory {% rf 'Exodus 33:18–19; 34:5–7' %}, will be fully manifested {% rf 'Revelation 18:1; Numbers 14:21' %}, as it was manifested in the life of Jesus. This will be possible only through Christ dwelling in them. As the Father dwelt in Christ and did His works through Him, so Christ will dwell in them and do His works through them, with all the glory going to the Father {% rf 'John 14:10; Matthew 5:16' %}. “I will dwell in them, and walk in them; and I will be their God, and they shall be my people” {% rf '2 Corinthians 6:16' %}. This is the mystery of godliness referenced in Scripture: “Christ in you, the hope of glory” {% rf '1 Timothy 3:16; Revelation 10:7' %}.[^4] We are complete and made perfect in Him {% rf 'Colossians 2:10' %}.
+
+> Even the mystery which hath been hid from ages and from generations, but *now is made manifest to his saints*: to whom God would make known what is the riches of the glory of this mystery among the Gentiles; *which is Christ in you, the hope of glory*: Whom we preach, warning every man, and teaching every man in all wisdom; *that we may present every man perfect in Christ Jesus*. 
+{% ct 'Colossians 1:26-28' %}
+
+Jesus’ purpose on earth was to glorify His Father: “I have glorified thee on the earth: I have finished the work which thou gavest me to do” {% rf 'John 17:4' %}. We have the same purpose: “Ye are the light of the world. … Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven” {% rf 'Matthew 5:14, 16' %}. We are to be the light of the world be being reflectors of the true Light {% rf 'John 8:12' %}, who Himself was “the brightness of his [Father’s] glory, and the express image of his person” {% rf 'Hebrews 1:3' %}. 
+
+> There is the Father, dwelling in light which no man can approach unto, whom no man hath seen, nor can see; of such transcendent glory, of such all-consuming brightness of holiness, that no man could look upon him and live. But the Father wants us to look upon him, and live; therefore the only begotten of the Father yielded himself freely as the gift, and became ourselves, in human flesh, that the Father in him might so vail his consuming glory and the rays of his brightness, that we might look and live. *And when we look there, and live, that bright, shining glory from the face of Jesus Christ shines into our hearts, and is reflected to the world.*
+{% ct 'Jones, Alonzo. General Conference Bulletin, vol. 1, February 27, 1895, p. 376' %}
+
+At first, Adam and Eve fulfilled their purpose of glorifying their Creator, because they were made in His image {% rf 'Genesis 1:26' %}. But since sin entered the world, humanity has fallen short of God’s glory, as self-sacrifice and compassion have given way to selfishness and cruelty {% rf 'Romans 3:23' %}. Nonetheless, God’s {% rf 'Genesis 3:15' false %} promise has been fulfilled, because after 6,000 years of depravity, His image in humanity has not been obliterated. Acts of kindness still exist. Even though the Bible predicts that before Christ’s return, “iniquity shall abound” and “the love of many shall wax cold,” there will still be a remnant in whom the glory of His character will once again be restored through the indwelling of Christ. {% rf 'John 13:34–35; Zephaniah 3:12–13' %}.
+
+> And *the glory which thou gavest me I have given them*; that they may be one, even as we are one: *I in them, and thou in me, that they may be made perfect in one*; and that the world may know that thou hast sent me, and hast loved them, as thou hast loved me. 
+{% ct 'John 17:22-23' %}
+
+The reflection of God’s love has been the grand purpose and high calling of every angel and every human. No created being, however, whether angel or human, can achieve it without Christ’s enabling grace. God is not merely loving; He *is* love. To reflect that love is to meet a divine standard, which requires divine power that a created being does not possess. But when Christ dwells in us, what was impossible becomes possible {% rf 'Mark 10:27' %}. It is impossible for angels to stay righteous without Christ, as it is impossible for us to become and remain righteous without Him. They need Him to keep them from sin; we need Him to save us from sin.
+
+> And, having made peace through the blood of his cross, *by him to reconcile all things unto himself*; by him, I say, *whether they be things in earth, or things in heaven*.
+{% ct 'Colossians 1:20' %}
+
+> Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself: that in the dispensation of the fullness of times he might *gather together in one all things in Christ, both which are in heaven, and which are on earth*; even in him.
+{% ct 'Ephesians 1:9-10' %}
+
+In the Old Testament, God demonstrated His desire to dwell in and among His people through the tabernacle: “let them make me a sanctuary; that I may dwell among them” {% rf 'Exodus 25:8' %}.[^5] The tabernacle was not on the outskirts of the Israelite camp {% rf 'Numbers 2:17' %}, but in the middle of it; Jesus, likewise, “dwelt among us” {% rf 'John 1:14' %}. In the New Testament, however, He went a step further, because He became one of us: “and the Word was made flesh, and dwelt among us” {% rf 'John 1:14' %}. He revealed that His desire to dwell among us is so great that He was willing to lay aside His divine nature and live among us *as one of us*.
+
+Jesus’ outward appearance was unpretentious; He had a human body like everyone else: “He hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him” {% rf 'Isaiah 53:2' %}. But His character reflected the glory of His Father: “and we beheld his glory, the glory as of the only-begotten of the Father” {% rf 'John 1:14' %}. Likewise, the Old Testament tabernacle was unassuming in its outward appearance, since it was a tent covered with animal skins {% rf 'Exodus 26:14' %}; inside, however, it was richly adorned with gold {% rf 'Exodus 26:29, 32; 37:1–2' %}.
+
+The temple symbolism also pointed to something else: our own high calling. We are the temples that Jesus desires to dwell in: “Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?” {% rf '1 Corinthians 3:16; 6:19–20' %}. Jesus demonstrated that it’s possible: God can dwell in human flesh. Our characters can be adorned with the beauty of His character.
+
+> According as *his divine power hath given unto us all things that pertain unto life and godliness*, through the knowledge of him that hath *called us to glory and virtue*: whereby are given unto us *exceeding great and precious promises: that by these ye might be partakers of the divine nature*, having escaped the corruption that is in the world through lust.
+{% ct '2 Peter 1:3-4' %}
+
+Jesus fully surrendered His will to His Father, which permitted His Father to be manifested in Him at all times: “He that hath seen me hath seen the Father” {% rf 'John 14:9' %}. It was His Father, not Jesus Himself, who did His works: “The words that I speak unto you I speak not of myself: but the Father that dwelleth in me, he doeth the works” {% rf 'John 14:10' %}. In emptying Himself and relying on His Father in all things, Jesus became like us.
+
+> But made himself of no reputation, and took upon him the form of a servant, and *was made in the likeness of men*: and being found in fashion as a man, *he humbled himself, and became obedient unto death, even the death of the cross*. 
+{% ct 'Philippians 2:7-8' %}
+
+As Jesus died to His own will, doing His Father’s will became foremost in His life. The same experience is available to us through the Holy Spirit. It begins when we are born again and then becomes a daily experience afterward {% rf 'John 3:5; 1 Corinthians 15:31' %}. Like Paul, we are called to die to self daily. Why? Because, first, the freedom to walk away is always there, and second, self never gives up trying to assert itself. Following Him is a daily commitment. Every morning that we open our eyes, we have a choice: will I live for self or for Christ today? Sin entered the universe because Lucifer chose to live for himself; he refused to be a temple for God’s dwelling. Adam and Eve did the same. What will we choose?
+
+> God manifest in sinful flesh, is the mystery of God—not God manifested in sinless flesh, but in sinful flesh. That is to say, *God will so dwell in our sinful flesh today that although that flesh be sinful, its sinfulness will not be felt or realized, nor cast any influence upon others, that God will so dwell yet in sinful flesh that in spite of all the sinfulness of sinful flesh, his influence, his glory, his righteousness, his character, shall be manifested wherever that person goes.*
+>
+> This was precisely the case with Jesus in the flesh. And so God has demonstrated to us all how we should glorify God. He has demonstrated to the universe how the universe is to glorify God—that is, *that God and God alone shall be manifested in every intelligence in the universe*. That was the intent of God from the beginning. That was His purpose, His eternal purpose, which He purposed in Christ Jesus our Lord. 
+{% ct 'General Conference Bulletin, vol. 1, 1895, p. 377.7' %}
+
+Let us not doubt and question, as did Nicodemus, “How can these things be?” {% rf 'John 3:9' %}. “With man it is impossible, but not with God, for with God all things are possible” {% rf 'Mark 10:26–27' %}. Let’s simply rejoice in it, and thank Him for it, because His promise cannot fail: “But as truly as I live, all the earth shall be filled with the glory of the LORD” {% rf 'Numbers 14:21' %}.
+
+> For God, who commanded the light to shine out of darkness, hath shined in our hearts, *to give the light of the knowledge of the glory of God in the face of Jesus Christ.*
+{% ct '2 Corinthians 4:6' %}
+
+> The heart needs to be purified, the soul needs to be saved, the whole character rebuilt, the mind transformed *into the very image and glory of God, so that the life shall reflect his righteousness*, to make manifest the knowledge of God alone to all the world.
+{% ct 'General Conference Daily Bulletin, vol. 1, February 17, 1897, p 62.4' %}
+
+As Jesus revealed the glory of God’s character in His life, so are we called to do the same, but not in our own strength. It’s a supernatural work that no amount of human effort can accomplish. Yet it cannot happen without our cooperation. It occurs only as we give free rein to the cleansing work of the Holy Spirit in our lives: “Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God” {% rf 'John 3:5' %}.
+
+> Not by works of righteousness which we have done, but according to his mercy he saved us, *by the washing of regeneration, and renewing of the Holy Ghost*; which he shed on us abundantly through Jesus Christ our Saviour; *that being justified by his grace, we should be made heirs according to the hope of eternal life*.
+{% ct 'Titus 3:5-7' %}
+
+God’s presence is a consuming fire to sin {% rf 'Deuteronomy 4:24; Hebrews 12:29' %}. It is impossible for Him to abide in us and not cleanse us from it. When we invite Him into our lives, He will convict us of sin through the Holy Spirit—guaranteed {% rf 'John 16:8' %}. We are the only possible impediment, because we make a choice every time we are convicted: resist it, or cooperate. If we resist, the sin remains and separates us from Him further {% rf 'Isaiah 59:2' %}. If we bring it to Him in repentance, He honors our desire to be cleansed by offering forgiveness and power to overcome. Every conviction is an opportunity to be more like Christ.
+
+As we continue to cooperate with the Holy Spirit, sin will continue to be purged from our lives. We will never feel like we have reached a state of perfection, however, for even Paul never made such a claim {% rf 'Philippians 3:12; 1 John 1:8' %}. We will always have room for growth in reflecting Christ more fully. But we can trust that He will accomplish the work that He began in us {% rf 'Philippians 3:12; 1:6' %}.
+
+We have assurance of this because at Christ’s second coming, He will have a people ready for translation. They will never taste death, even though the wages of sin is death {% rf '1 Corinthians 15:51; 1 Thessalonians 4:16–17; Romans 6:23' %}. That won’t mean they had never sinned, because all have come short of God’s glory {% rf 'Romans 3:23' %}. But it does mean that Christ died the death that was theirs, and with their permission, washed them clean from sin, and clothed them in His robe of righteousness {% rf 'Revelation 7:14; Isaiah 61:10' %}. They will not feel perfect, but Christ will have so transformed their lives that they would rather die than knowingly sin against Him {% rf 'Revelation 12:11' %}.
+
+In contrast to these, there will be a second group of people who would rather die than face Him {% rf 'Revelation 6:15–17' %}. These chose to cling to sin, repeatedly resisting the Spirit’s convictions. Sadly, they will be consumed by the brightness of His glory {% rf '2 Thessalonians 2:8; Psalm 24:3–5' %}.
+
+One way or another, sin will be consumed {% rf '2 Peter 3:13; Deuteronomy 4:24' %}. The beauty of the gospel is we do not have to be consumed with it, because Christ can consume it by dwelling in us daily now. Our choices matter. How we respond to the convictions of the Holy Spirit now will shape our experience of His second coming then.
+
+What about God? Will His name ever be exonerated from Satan's accusations? The deceiver succeeded in disqualifying Adam and Eve from the third party jury that would judge the controversy between him and God. However, he failed to overcome the second Adam, Jesus Christ, who came to redeem the lost race—and to qualify them to be judges again! By the grace of Christ, the saved will be law-abiding citizens once more. Their ability to differentiate between right and wrong will be restored. [During the millennium](/posts/prophecy/millennium.md#what-do-the-saved-do-in-heaven), they will be the judges that Adam and Eve failed to be because of their fall. Thus, the everlasting covenant will be fulfilled in them. They will be made righteous by the power of God, fit to receive eternal life and the everlasting possession of earth.
+
+But there is one more part to the everlasting covenant, one more blessing that the righteous will receive. They will have peace, both internal and external. Self--the rebellious, carnal nature that originated in the heart of Lucifer, infected a third of the angels, and spread to the entire human race--will be conquered. The redeemed will be reconciled to their Father and submitted to His will. The throne of their hearts will belong to Christ, the only King qualified to reign upon it.
+
+The universe, too, will be at rest, for God's character will be vindicated. The universe will be reconciled to its Creator, the questions answered, the rebellion vanquished, the [sabbatismos](/posts/gospel/resting.md) restored. Christ's character will be reflected in every angel and every human. The angels will have seen--and the redeemed experienced--the power of self-sacrificing love to conquer selfishness, hatred, and pride. All will live in a never-ending state of rest in Christ, because His righteousness will be manifested in all.
+
+ > And the work of righteousness shall be *peace*; and the effect of righteousness *quietness and assurance forever*.
+{% ct 'Isaiah 31:17' %}
+
+Righteousness always bring peace, because righteousness is right doing, or obedience to God's law, which will be written in every heart as a fulfillment of the covenant promise to Abraham.
+
+> But this shall be the *covenant that I will make with the house of Israel*; after those days, saith the LORD, *I will put my law in their inward parts, and write it in their hearts*; and will be their God, and they shall be my people.
+{% ct 'Jeremiah 31:33' %}
+
+> O that thou hadst *hearkened to my commandments*! Then had thy *peace been as a river*, and thy righteousness as the waves of the sea.
+{% ct 'Isaiah 48:18' %}
+
+Lucifer disrupted [God's heavenly sabbatismos](/posts/gospel/unrest.md) because He refused to love his Creator and neighbors (the angels under his command). In refusing to love, he refused to keep God's law, for "love is the fulfilling of the law" {% rf 'Romans 13:10' %}. 
+
+> Master, which is the great commandment in the law? Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself. On these two commandments hang all the law and the prophets.
+{% ct 'Matthew 22:36–40' %}
+
+The Bible declares that there has always been a law, even for the angels to keep.
+
+> Bless the LORD, ye his angels, that excel in strength, *that do his commandments*, hearkening unto the voice of his word.
+{% ct 'Psalm 103:20' %}
+
+> The works of his hands are verity and judgment; *all his commandments are sure. They stand fast for ever and ever*, and are done in truth and uprightness.
+{% ct 'Psalm 111:7–8' %}
+
