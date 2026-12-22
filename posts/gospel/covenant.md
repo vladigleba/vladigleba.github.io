@@ -213,12 +213,12 @@ What about God? Will His name ever be exonerated from Satan's accusations? The d
 
 But there is one more part to the everlasting covenant, one more blessing that the righteous will receive. They will have peace, both internal and external. Self--the rebellious, carnal nature that originated in the heart of Lucifer, infected a third of the angels, and spread to the entire human race--will be conquered. The redeemed will be reconciled to their Father and submitted to His will. The throne of their hearts will belong to Christ, the only King qualified to reign upon it.
 
-The universe, too, will be at rest, for God's character will be vindicated. The universe will be reconciled to its Creator, the questions answered, the rebellion vanquished, the [sabbatismos](/posts/gospel/resting.md) restored. Christ's character will be reflected in every angel and every human. The angels will have seen--and the redeemed experienced--the power of self-sacrificing love to conquer selfishness, hatred, and pride. All will live in a never-ending state of rest in Christ, because His righteousness will be manifested in all.
+The universe, too, will be at rest, for God's character will be vindicated. All inhabitants will be reconciled to their Creator, their questions answered, the rebellion vanquished, the [sabbatismos](/posts/gospel/resting.md) restored. The angels will have seen--and the redeemed experienced--the power of self-sacrificing love to conquer selfishness, hatred, and pride. Christ's character will be reflected in every individual. All will be at rest in Him.
 
  > And the work of righteousness shall be *peace*; and the effect of righteousness *quietness and assurance forever*.
 {% ct 'Isaiah 31:17' %}
 
-Righteousness always bring peace, because righteousness is right doing, or obedience to God's law, which will be written in every heart as a fulfillment of the covenant promise to Abraham.
+Lucifer's heavenly rebellion and subsequent rule on planet earth will demonstrate that disobedience to God's law can only bring distress. All who study the history of the controversy will acknowledge that peace is found in righteousness alone. They will recognize that God's law is indispensable, because it defines righteousness, All will acknowledge that it cannot be improved. And all will gladly obey it, because Christ will have written it upon every heart in fulfillment of the covenant promise to Abraham.
 
 > But this shall be the *covenant that I will make with the house of Israel*; after those days, saith the LORD, *I will put my law in their inward parts, and write it in their hearts*; and will be their God, and they shall be my people.
 {% ct 'Jeremiah 31:33' %}
@@ -226,16 +226,11 @@ Righteousness always bring peace, because righteousness is right doing, or obedi
 > O that thou hadst *hearkened to my commandments*! Then had thy *peace been as a river*, and thy righteousness as the waves of the sea.
 {% ct 'Isaiah 48:18' %}
 
-Lucifer disrupted [God's heavenly sabbatismos](/posts/gospel/unrest.md) because He refused to love his Creator and neighbors (the angels under his command). In refusing to love, he refused to keep God's law, for "love is the fulfilling of the law" {% rf 'Romans 13:10' %}. 
-
-> Master, which is the great commandment in the law? Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself. On these two commandments hang all the law and the prophets.
-{% ct 'Matthew 22:36–40' %}
-
-The Bible declares that there has always been a law, even for the angels to keep.
+God's law can be summed up in one word: love--of God and neighbor {% rf 'Matthew 22:36-40' %}. Lucifer disrupted [God's heavenly sabbatismos](/posts/gospel/unrest.md) because He refused to love his Creator and the angels under his command (his neighbors). In refusing to love, he refused to keep God's law, for "love is the fulfilling of the law" {% rf 'Romans 13:10' %}. There has always been a law of love, even for the angels.
 
 > Bless the LORD, ye his angels, that excel in strength, *that do his commandments*, hearkening unto the voice of his word.
 {% ct 'Psalm 103:20' %}
 
-> The works of his hands are verity and judgment; *all his commandments are sure. They stand fast for ever and ever*, and are done in truth and uprightness.
+> The works of his hands are verity and judgment; all his commandments are sure. *They stand fast for ever and ever*, and are done in truth and uprightness.
 {% ct 'Psalm 111:7–8' %}
 
