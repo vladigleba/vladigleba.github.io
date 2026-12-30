@@ -211,7 +211,7 @@ One way or another, sin will be consumed {% rf '2 Peter 3:13; Deuteronomy 4:24' 
 
 What about God? Will His name ever be exonerated from Satan’s accusations? The deceiver succeeded in disqualifying Adam and Eve from the third party jury that would judge the controversy between him and God. However, he failed to overcome the second Adam, Jesus Christ, who came to redeem the lost race—and to qualify them to be judges again! By the grace of Christ, the saved will be law-abiding citizens once more. Their ability to differentiate between right and wrong will be restored. [During the millennium](/posts/prophecy/millennium.md#what-do-the-saved-do-in-heaven), they will be the judges that Adam and Eve failed to be because of their fall. Thus, the everlasting covenant will be fulfilled in them. They will be made righteous by the power of God, fit to receive eternal life and the everlasting possession of earth.
 
-But there is one more part to the everlasting covenant, one more blessing that the righteous will receive. They will have peace, both internal and external. Self—the rebellious, carnal nature that originated in the heart of Lucifer, infected a third of the angels, and spread to the entire human race—will be conquered. The redeemed will be reconciled to their Father and submitted to His will. The throne of their hearts will belong to Christ, the only King qualified to reign upon it.
+But there is one more part to the everlasting covenant, one more blessing that the righteous will receive. They will have rest, both internal and external. Self—the rebellious, carnal nature that originated in the heart of Lucifer, infected a third of the angels, and spread to the entire human race—will be conquered. The redeemed will be reconciled to their Father and submitted to His will. The throne of their hearts will belong to Christ, the only King qualified to reign upon it.
 
 The universe, too, will be at rest, for God’s character will be vindicated. All inhabitants will be reconciled to their Creator, the questions answered, the rebellion vanquished, the [sabbatismos](/posts/gospel/resting.md) restored. The angels will have seen—and the redeemed will have experienced—the power of self-sacrificing love to conquer selfishness. That power will be on full display as every individual reflects the glory of Christ’s character. All will be at peace in Him.
 
@@ -226,29 +226,33 @@ All who study the history of the controversy between God and Satan will acknowle
 > The works of his hands are verity and judgment; all his commandments are sure. *They stand fast for ever and ever*, and are done in truth and uprightness.
 {% ct 'Psalm 111:7–8' %}
 
-An unfallen angel needs God’s law to define right and wrong as much as a fallen human, because righteousness belongs to God alone {% rf 'Isaiah 54:17; Jeremiah 23:6; Philippians 3:9' %}. Neither we nor the angels have an inherent righteousness of our own. We can be righteous only by allowing God to manifest His righteousness in us. The same is true of eternal life, which is dependent on righteousness. The redeemed will not inherently possess it in heaven. Like righteousness, it will be a gift that God continues to give—for eternity.[^6]
+An unfallen angel needs God’s law to define right and wrong as much as a fallen human, because righteousness belongs to God alone {% rf 'Isaiah 54:17; Jeremiah 23:6; Philippians 3:9' %}. Neither we nor the angels have an inherent righteousness of our own. We can be righteous only by allowing God to manifest His righteousness in us. And since righteousness is the prerequisite to eternal life, it too will not be inherent to the redeemed in heaven. It will be a gift that God keeps on giving without end.[^6]
 
-What is true of righteousness is also true of love. Righteousness, as defined by God’s law, is love in action. And once again, neither we nor the angels are capable of it, because God alone is love. We are capable of loving others only because we are made in His image. Love has been, is, and always will be God’s gift to us {% rf '1 John 4:7' %}.
+What is true of righteousness (right doing) is also true of God's law, which defines righteousness in practical terms. We are incapable of keeping His law without His grace. On our own, it becomes an impossible burden. But if He dwells in us, we become partakers of His righteousness, and He begins to keep His commandments in us. Obeying Him becomes a delight, especially if we are motivated by love. After all, the Ten Commandments can be distilled down to loving God and neighbor {% rf 'Matthew 22:36–40' %}. "Love is the fulfilling of the law" {% rf 'Romans 13:10' %}. But once again, neither we nor the angels are capable of love, because God alone is love. We are able to love others only because we are made in His image. Love has been, is, and always will be God’s gift to us {% rf '1 John 4:7' %}.
 
-The same is true of His law. The Ten Commandments define what it means to love God and neighbor {% rf 'Matthew 22:36–40; Romans 13:10' %}, and since love is a gift from Him, we are incapable of keeping His law on our own. We need Him to dwell in us, or His commandments become an impossible burden. This also applies to angels and explains Lucifer’s fall. He refused to be a temple for God and, as a result, lost the ability to love his Creator and neighbors (the angels under his command). Keeping God's love became an impossibility, and he rebelled against it.
-
-Lucifer believed he could find greater happiness apart from God, but separated from His love, happiness became elusive. Love was replaced by selfishness in the initial stages, but eventually it progressed into hatred of those he once loved. In such a state, he also lost the ability to understand truth, particularly the truth that life exists only where love exists. He did not suspect that hatred bears only bitter fruit, which, when fully matured, brings death. Indeed, it destroys itself.[^7]
-
-[7]: This is why it is absurd for Christians to ask for eternal life while there is hatred in the heart. Such a state would turn heaven into a never-ending hell.
-
-To sum up, the law of God is essential because it defines righteousness, shows our lack of it, and points us to Christ, its source. He then imparts His righteousness to us by writing His law upon our heart through the work of the Holy Spirit. Obeying God—loving Him and others—then becomes a delight, as it was to Jesus {% rf 'Psalm 40:8' %}. This will be the experience of every inhabitant of heaven, the fulfillment of God’s covenant promise to Abraham.
-
-> But this shall be the *covenant that I will make with the house of Israel*; after those days, saith the LORD, *I will put my law in their inward parts, and write it in their hearts*; and will be their God, and they shall be my people.
-{% ct 'Jeremiah 31:33' %}
+These principles also apply to angels. Lucifer, for example, fell because he refused to be a temple for God's presence. As a result, he lost the ability to love his Creator and neighbors (the angels under his command). Keeping God's law became an impossibility, and he rebelled against it. He believed he could find greater happiness apart from God, but separated from His love, happiness became elusive. Love was gradually displaced by selfishness, which eventually progressed into hatred of those he once loved. In such a state, he also lost the ability to understand truth, particularly the principle that life exists only where love exists. He did not suspect that hatred would bear only bitter fruit, which, when fully matured, would bring death. Indeed, it would destroy itself.[^7]
 
 > O that thou hadst *hearkened to my commandments*! Then had thy *peace been as a river*, and thy righteousness as the waves of the sea.
 {% ct 'Isaiah 48:18' %}
 
-God's law can be summed up in one word: love--of God and neighbor {% rf 'Matthew 22:36-40' %}. Lucifer disrupted [God's heavenly sabbatismos](/posts/gospel/unrest.md) because He refused to love his Creator and the angels under his command (his neighbors). In refusing to love, he refused to keep God's law, for "love is the fulfilling of the law" {% rf 'Romans 13:10' %}. There has always been a law of love, even for the angels.
+Let's summarize what we've learned. The law of God is critical to His government of rest, because it defines righteousness, the fruit of which is peace. Love is the fulfilling of the law, the motivation behind obedience. The source of love is God. When we invite Him to dwell in us, we become partakers of His love, and obeying Him becomes a delight, as it was to Jesus {% rf 'Psalm 40:8' %}. We begin to desire what is right in God's eyes, and He gives us the power to do it in Christ. As we stay connected to Him, the Holy Spirit starts molding our characters to reflect His, qualifying us for eternal life. This will be the experience of every inhabitant of heaven and the fulfillment of God’s covenant promise to Abraham.
 
-> Bless the LORD, ye his angels, that excel in strength, *that do his commandments*, hearkening unto the voice of his word.
-{% ct 'Psalm 103:20' %}
+> But this shall be the *covenant that I will make with the house of Israel*; after those days, saith the LORD, *I will put my law in their inward parts, and write it in their hearts*; and will be their God, and they shall be my people.
+{% ct 'Jeremiah 31:33' %}
 
-> The works of his hands are verity and judgment; all his commandments are sure. *They stand fast for ever and ever*, and are done in truth and uprightness.
-{% ct 'Psalm 111:7–8' %}
+In God’s covenant with Abraham, we find the promise of righteousness, of an everlasting possession of the whole earth, of everlasting life, and of rest. Righteousness makes the other three possible, and we receive by faith in the One who promised it. Christ and His righteousness are our only hope. Like Abraham, we look forward to the resurrection for the fulfillment of God’s promise: the earth made new “wherein dwelleth righteousness” {% rf '2 Peter 3:13' %}.
 
+Even though Abraham didn't understand how he and Sarah would have a son in their old age, he believed that God was powerful enough to keep His promise of making him a father of many nations {% rf 'Genesis 17:4-5' %}.
+
+> And being *fully persuaded* that, what he had promised, he was *able also to perform*. And therefore it was imputed to him for righteousness. 
+{% ct 'Romans 4:21-22' %}
+
+Even though we don't understand how God can give us victory over the sins that bind us, we can be fully persuaded that He is powerful enough to do it. "But where sin abounded, grace did much more abound" {% rf 'Romans 5:20' %}.
+
+> Now unto him that is able *to keep you from falling, and to present you faultless* before the presence of his glory with exceeding joy, to the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.
+{% ct 'Jude 1:24-25' %}
+
+Abraham looked beyond the possession of earthly Canaan, for he “looked for a city which hath foundations, whose builder and maker is God” {% rf 'Hebrews 11:10' %}. One day soon, God will resurrect him, along with all of his spiritual descendants, to live in that city, the New Jerusalem, forever. As He walks through the streets of gold, he will see the promise fulfilled, far above his anything he could’ve imagined. If we do not resist, we will see it fulfilled for us too.
+
+> Their children also *multipliedst thou as the stars of heaven, and broughtest them into the land*, concerning which thou hadst promised to their fathers, that they should go in to possess it.
+{% ct 'Nehemiah 9:23' %}

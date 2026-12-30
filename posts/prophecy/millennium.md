@@ -29,9 +29,11 @@ Jesus said He was going to heaven to prepare a place for His followers—promisi
 > And there were voices, and thunders, and lightnings; and *there was a great earthquake, such as was not since men were upon the earth, so mighty an earthquake, and so great*. And the great city was divided into three parts, and the cities of the nations fell: and great Babylon came in remembrance before God, to give unto her the cup of the wine of the fierceness of his wrath. And *every island fled away, and the mountains were not found. And there fell upon men a great hail out of heaven, every stone about the weight of a talent*: and men blasphemed God because of the plague of the hail; for the plague thereof was exceeding great.
 {% ct 'Revelation 16:18-21' %}
 
-Because Jesus conquered death, all who have accepted His great sacrifice on their behalf and have died in Him will be resurrected at His coming. Together with the righteous who remain alive, they will be taken up to live with Him in heaven, never to be separated from Him again.
+Because Jesus conquered death, all who have accepted His great sacrifice on their behalf and have died in Him will be resurrected at His coming. Together with the righteous who remain alive, they will be taken up to live with Him in heaven, never to be separated from Him again.[^1]
 
 The earth, on the other hand, will be devastated by the most catastrophic earthquake and hailstorm since creation. Revelation says that the hailstones will each weigh about a talent—about 75 pounds—and that the earthquake will cause the islands and mountains to move out of their places.
+
+[^1]: These two groups were represented by Elijah and Moses at Christ's transfiguration. Moses symbolized the righteous dead who will be resurrected and Elijah the righteous living who never taste death. Christ's transfiguration was a miniature representation of the glory of the second coming {% rf 'Mark 9:2-4' %}.
 
 ## How will the lost experience His coming?
 
