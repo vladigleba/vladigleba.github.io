@@ -33,7 +33,7 @@ Because Jesus conquered death, all who have accepted His great sacrifice on thei
 
 The earth, on the other hand, will be devastated by the most catastrophic earthquake and hailstorm since creation. Revelation says that the hailstones will each weigh about a talent—about 75 pounds—and that the earthquake will cause the islands and mountains to move out of their places.
 
-[^1]: These two groups were represented by Elijah and Moses at Christ's transfiguration. Moses symbolized the righteous dead who will be resurrected and Elijah the righteous living who never taste death. Christ's transfiguration was a miniature representation of the glory of the second coming {% rf 'Mark 9:2-4' %}.
+[^1]: These two groups were represented by Elijah and Moses at Christ’s transfiguration. Moses symbolized the righteous dead who will be resurrected and Elijah the righteous living who never taste death. Christ’s transfiguration was a miniature representation of the glory of the second coming {% rf 'Mark 9:2–4' %}.
 
 ## How will the lost experience His coming?
 
